@@ -64,7 +64,7 @@ Belangrijk:
 - In de tab **'verzamel'** staat elke versie van elke connector onder elkaar, inclusief datum. Copy paste dus de tab van de nieuwe release, plak deze onderdaan en vul de datum aan.
 - In de tab **'draaitabel'** (obv 'verzamel') kan je dan het aantal nieuwe onderwerpen zien en een leuke figuur. Voeg hiervoor nog de som toe van het aantal onderwerpen. (dit laatste na volgende stap)
 - Filter in de draaitabel vervolgens op de laatste en voorlaatste release, en kopieer vervolgens bij 'nieuwe onderwerpen' de nieuwe onderwerpen.
-- Vul in de tab **'uitdovend'** de uitdovende en uitgedoofde onderwerpen aan.
+- Vul in de tab **'uitdovend'** de uitdovende onderwerpen aan. In de tab 'gaan verdwijnen' de uitgedoofde en bij 'delete maar' voeg je de verwijderde onderwerpen toe aan de lijst. Zet ook alle interne en archiefonderwerpen in de bijhorende tabs. 
 - Voeg op de eerste tab '**info en handleiding'** een korte beschrijving toe van de release.
 - Maak de tab met de derde laatste datum onzichtbaar.
 
